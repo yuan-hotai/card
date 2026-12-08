@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>戴雯緣 電子名片</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#eef1f5,#0e1622);--card:light-dark(#fff,#16212f);--ink:light-dark(#18202a,#eef2f7);--mut:light-dark(#5a6470,#9aa6b4);--blue:light-dark(#1d4d9f,#7fa8ec);--blue2:#1d4d9f;--red:light-dark(#b5121b,#ff7a80);--gray:light-dark(#d3d7dc,#2a3646);--line:light-dark(#e3e6ea,#243041)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+.serif{font-family:"Noto Serif TC",serif}
+a{color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.wrap{max-width:460px;margin:0 auto;padding:20px 16px 40px}
+.card{background:var(--card);border-radius:18px;overflow:hidden;box-shadow:0 10px 30px rgba(20,40,80,.14);display:grid;grid-template-columns:14px 4px 1fr}
+.card .b1{background:linear-gradient(180deg,#174f9c,#2b6fc4)}.card .b2{background:#8e979f}
+.face{padding:22px 20px 20px}
+.top{display:flex;align-items:center;gap:12px}
+.top svg{width:46px;height:46px;flex:none}
+.brand{font-size:22px;font-weight:900;color:var(--blue);line-height:1.1}
+.brand small{display:block;font-family:"Noto Sans TC",sans-serif;font-size:10.5px;letter-spacing:.18em;font-weight:500;margin-top:4px}
+.motto{margin-top:12px;padding-top:8px;border-top:2px solid #8e979f;color:var(--red);font-weight:700;font-size:13.5px;display:flex;flex-wrap:wrap;gap:4px 12px}
+.who{margin-top:20px;display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.name{font-size:40px;font-weight:900;letter-spacing:.18em;line-height:1}
+.role{color:var(--mut);font-size:14px;margin-top:8px}
+.phone{font-size:22px;font-weight:500;letter-spacing:.06em;white-space:nowrap}
+</style>
+<main class="wrap">
+<section class="card" aria-label="名片">
+ <div class="b1"></div><div class="b2"></div>
+ <div class="face">
+  <div class="top">
+   <svg viewBox="0 0 106 107" aria-hidden="true">
+  <rect x="5" y="6" width="100" height="100" fill="#cfd2d4"/>
+  <rect x="6.5" y="7.5" width="98" height="98" fill="#8a8c8e"/>
+  <rect x="0" y="0" width="100" height="100" fill="#e50012"/>
+  <rect x="3.8" y="3.8" width="92.4" height="92.4" fill="#2a6db5"/>
+  <path d="M7.8 7.8H48.2V29.5H51.8V7.8H92.2V92.2H51.8V69H48.2V92.2H7.8Z" fill="#e50012"/>
+  <path d="M12.4 12.4H42.6V35.7H57.4V12.4H87.6V87.6H57.4V63.8H42.6V87.6H12.4Z" fill="#fff"/>
+</svg>
+   <div class="brand serif">和泰保經團隊<small>HO TAI INSURANCE BROKER</small></div>
+  </div>
+  <div class="motto"><span>SINCE 1991</span><span>客觀</span><span>專業</span><span>誠信</span><span>負責</span></div>
+  <div class="who">
+   <div><div class="name serif">戴雯緣</div><div class="role">保險經紀人 ・ 國考職能治療師</div></div>
+   <div class="phone">0986-031-955</div>
+  </div>
+ </div>
+</section>
+
+<style>
+.acts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:16px}
+.act{display:flex;align-items:center;gap:10px;min-height:56px;padding:10px 14px;border-radius:14px;background:var(--card);text-decoration:none;border:1px solid var(--line);font-weight:700;font-size:15px}
+.act span{display:block;font-weight:400;font-size:12.5px;color:var(--mut);overflow-wrap:anywhere}
+.act i{flex:none;width:32px;height:32px;border-radius:10px;display:grid;place-items:center;font-style:normal;color:#fff;font-size:15px;background:var(--blue2)}
+.act.line i{background:#06c755}
+.act:focus-visible,.btn:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.qrcard{margin-top:16px;background:var(--card);border-radius:18px;padding:18px;display:flex;gap:16px;align-items:center;border:1px solid var(--line)}
+.qrwrap{flex:none;width:132px;height:132px;background:#fff;padding:9px;border-radius:10px}
+.qrsvg{width:100%;height:100%;display:block}
+.qrcard h2{margin:0 0 4px;font-size:17px}
+.qrcard p{margin:0;color:var(--mut);font-size:14px}
+@media(max-width:360px){.qrcard{flex-direction:column;text-align:center}}
+</style>
+<nav class="acts" aria-label="聯絡方式">
+ <a class="act" href="tel:0986031955"><i>☎</i><div>撥打手機<span>0986-031-955</span></div></a>
+ <a class="act line" href="https://line.me/ti/p/vq-EQGUwcY" target="_blank" rel="noopener"><i>L</i><div>個人 LINE<span>點我加好友</span></div></a>
+ <a class="act" href="mailto:lovewendy8432@gmail.com"><i>✉</i><div>寄 Email<span>lovewendy8432@gmail.com</span></div></a>
+ <a class="act" href="https://www.ho-tai.com.tw" target="_blank" rel="noopener"><i>⌂</i><div>公司網站<span>www.ho-tai.com.tw</span></div></a>
+<a class="act line" style="grid-column:1/-1" href="https://lin.ee/nOg1zzd" target="_blank" rel="noopener"><i>L</i><div>官方 LINE<span>lin.ee/nOg1zzd</span></div></a>
+</nav>
+<section class="qrcard">
+ <div class="qrwrap"><svg class="qrsvg" role="img" aria-label="LINE QR code" viewBox="0 0 29 29" shape-rendering="crispEdges"><path d="M0 0h7v1h-7zM9 0h2v1h-2zM12 0h1v1h-1zM14 0h1v1h-1zM19 0h1v1h-1zM22 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h2v1h-2zM13 1h1v1h-1zM17 1h1v1h-1zM19 1h1v1h-1zM22 1h1v1h-1zM28 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM11 2h2v1h-2zM15 2h1v1h-1zM19 2h1v1h-1zM22 2h1v1h-1zM24 2h3v1h-3zM28 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM10 3h2v1h-2zM13 3h1v1h-1zM16 3h1v1h-1zM19 3h2v1h-2zM22 3h1v1h-1zM24 3h3v1h-3zM28 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM8 4h1v1h-1zM11 4h3v1h-3zM16 4h4v1h-4zM22 4h1v1h-1zM24 4h3v1h-3zM28 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM14 5h7v1h-7zM22 5h1v1h-1zM28 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h7v1h-7zM15 7h1v1h-1zM17 7h2v1h-2zM20 7h1v1h-1zM0 8h1v1h-1zM2 8h1v1h-1zM4 8h1v1h-1zM6 8h1v1h-1zM9 8h1v1h-1zM11 8h2v1h-2zM16 8h1v1h-1zM19 8h2v1h-2zM24 8h1v1h-1zM27 8h1v1h-1zM2 9h2v1h-2zM7 9h2v1h-2zM12 9h2v1h-2zM15 9h3v1h-3zM21 9h3v1h-3zM25 9h1v1h-1zM28 9h1v1h-1zM1 10h1v1h-1zM4 10h3v1h-3zM8 10h2v1h-2zM12 10h1v1h-1zM14 10h3v1h-3zM20 10h2v1h-2zM23 10h2v1h-2zM26 10h3v1h-3zM3 11h1v1h-1zM8 11h1v1h-1zM11 11h4v1h-4zM16 11h4v1h-4zM21 11h2v1h-2zM27 11h1v1h-1zM2 12h3v1h-3zM6 12h7v1h-7zM14 12h2v1h-2zM21 12h2v1h-2zM25 12h1v1h-1zM27 12h2v1h-2zM0 13h1v1h-1zM5 13h1v1h-1zM7 13h2v1h-2zM11 13h1v1h-1zM14 13h2v1h-2zM17 13h2v1h-2zM20 13h3v1h-3zM25 13h1v1h-1zM28 13h1v1h-1zM0 14h4v1h-4zM5 14h3v1h-3zM11 14h1v1h-1zM13 14h1v1h-1zM18 14h1v1h-1zM21 14h1v1h-1zM25 14h1v1h-1zM27 14h2v1h-2zM1 15h1v1h-1zM4 15h1v1h-1zM9 15h1v1h-1zM11 15h1v1h-1zM15 15h1v1h-1zM17 15h2v1h-2zM20 15h1v1h-1zM24 15h2v1h-2zM27 15h1v1h-1zM1 16h7v1h-7zM10 16h3v1h-3zM16 16h1v1h-1zM19 16h4v1h-4zM25 16h1v1h-1zM27 16h2v1h-2zM1 17h1v1h-1zM3 17h1v1h-1zM5 17h1v1h-1zM8 17h1v1h-1zM10 17h2v1h-2zM13 17h1v1h-1zM15 17h3v1h-3zM21 17h2v1h-2zM25 17h2v1h-2zM28 17h1v1h-1zM0 18h1v1h-1zM2 18h1v1h-1zM4 18h1v1h-1zM6 18h2v1h-2zM10 18h1v1h-1zM14 18h4v1h-4zM21 18h4v1h-4zM27 18h2v1h-2zM1 19h5v1h-5zM13 19h2v1h-2zM16 19h4v1h-4zM23 19h3v1h-3zM27 19h1v1h-1zM0 20h1v1h-1zM3 20h8v1h-8zM12 20h1v1h-1zM14 20h3v1h-3zM19 20h6v1h-6zM8 21h5v1h-5zM14 21h2v1h-2zM17 21h4v1h-4zM24 21h1v1h-1zM26 21h3v1h-3zM0 22h7v1h-7zM9 22h1v1h-1zM11 22h3v1h-3zM19 22h2v1h-2zM22 22h1v1h-1zM24 22h2v1h-2zM27 22h2v1h-2zM0 23h1v1h-1zM6 23h1v1h-1zM9 23h4v1h-4zM15 23h1v1h-1zM17 23h2v1h-2zM20 23h1v1h-1zM24 23h2v1h-2zM28 23h1v1h-1zM0 24h1v1h-1zM2 24h3v1h-3zM6 24h1v1h-1zM8 24h2v1h-2zM11 24h2v1h-2zM15 24h1v1h-1zM17 24h1v1h-1zM20 24h5v1h-5zM27 24h1v1h-1zM0 25h1v1h-1zM2 25h3v1h-3zM6 25h1v1h-1zM9 25h2v1h-2zM12 25h1v1h-1zM15 25h5v1h-5zM21 25h1v1h-1zM23 25h2v1h-2zM26 25h1v1h-1zM0 26h1v1h-1zM2 26h3v1h-3zM6 26h1v1h-1zM8 26h4v1h-4zM17 26h1v1h-1zM19 26h2v1h-2zM23 26h3v1h-3zM28 26h1v1h-1zM0 27h1v1h-1zM6 27h1v1h-1zM9 27h1v1h-1zM14 27h1v1h-1zM17 27h2v1h-2zM20 27h1v1h-1zM22 27h2v1h-2zM27 27h1v1h-1zM0 28h7v1h-7zM8 28h1v1h-1zM10 28h1v1h-1zM12 28h1v1h-1zM14 28h1v1h-1zM16 28h2v1h-2zM19 28h3v1h-3zM23 28h1v1h-1zM27 28h2v1h-2z"/></svg></div>
+ <div><h2>個人 LINE</h2><p>用手機相機或 LINE 掃描，即可加我為好友，保單問題隨時問。</p></div>
+</section>
+<section class="qrcard">
+ <div class="qrwrap"><svg class="qrsvg" role="img" aria-label="官方 LINE QR code" viewBox="0 0 25 25" shape-rendering="crispEdges"><path d="M0 0h7v1h-7zM8 0h4v1h-4zM13 0h4v1h-4zM18 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM9 1h1v1h-1zM12 1h1v1h-1zM16 1h1v1h-1zM18 1h1v1h-1zM24 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM9 2h1v1h-1zM11 2h1v1h-1zM14 2h1v1h-1zM18 2h1v1h-1zM20 2h3v1h-3zM24 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM8 3h2v1h-2zM11 3h3v1h-3zM16 3h1v1h-1zM18 3h1v1h-1zM20 3h3v1h-3zM24 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM8 4h2v1h-2zM13 4h1v1h-1zM16 4h1v1h-1zM18 4h1v1h-1zM20 4h3v1h-3zM24 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM11 5h1v1h-1zM13 5h2v1h-2zM18 5h1v1h-1zM24 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h7v1h-7zM8 7h1v1h-1zM12 7h1v1h-1zM14 7h1v1h-1zM0 8h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM11 8h1v1h-1zM15 8h1v1h-1zM17 8h5v1h-5zM24 8h1v1h-1zM1 9h2v1h-2zM4 9h2v1h-2zM7 9h1v1h-1zM9 9h3v1h-3zM15 9h2v1h-2zM20 9h2v1h-2zM23 9h1v1h-1zM0 10h1v1h-1zM3 10h1v1h-1zM5 10h4v1h-4zM11 10h1v1h-1zM13 10h1v1h-1zM15 10h1v1h-1zM17 10h2v1h-2zM21 10h2v1h-2zM0 11h3v1h-3zM5 11h1v1h-1zM7 11h1v1h-1zM9 11h3v1h-3zM19 11h2v1h-2zM22 11h2v1h-2zM6 12h1v1h-1zM8 12h2v1h-2zM11 12h1v1h-1zM15 12h1v1h-1zM17 12h3v1h-3zM21 12h4v1h-4zM0 13h6v1h-6zM7 13h4v1h-4zM12 13h1v1h-1zM15 13h1v1h-1zM20 13h1v1h-1zM23 13h1v1h-1zM2 14h3v1h-3zM6 14h2v1h-2zM9 14h5v1h-5zM15 14h1v1h-1zM18 14h5v1h-5zM5 15h1v1h-1zM7 15h1v1h-1zM11 15h1v1h-1zM15 15h1v1h-1zM17 15h4v1h-4zM22 15h2v1h-2zM0 16h2v1h-2zM5 16h2v1h-2zM8 16h1v1h-1zM12 16h1v1h-1zM16 16h7v1h-7zM8 17h1v1h-1zM10 17h1v1h-1zM13 17h2v1h-2zM16 17h1v1h-1zM20 17h1v1h-1zM0 18h7v1h-7zM8 18h1v1h-1zM10 18h1v1h-1zM14 18h1v1h-1zM16 18h1v1h-1zM18 18h1v1h-1zM20 18h1v1h-1zM0 19h1v1h-1zM6 19h1v1h-1zM12 19h1v1h-1zM16 19h1v1h-1zM20 19h5v1h-5zM0 20h1v1h-1zM2 20h3v1h-3zM6 20h1v1h-1zM8 20h1v1h-1zM11 20h1v1h-1zM13 20h2v1h-2zM16 20h9v1h-9zM0 21h1v1h-1zM2 21h3v1h-3zM6 21h1v1h-1zM10 21h1v1h-1zM12 21h1v1h-1zM14 21h2v1h-2zM18 21h2v1h-2zM22 21h3v1h-3zM0 22h1v1h-1zM2 22h3v1h-3zM6 22h1v1h-1zM9 22h1v1h-1zM11 22h4v1h-4zM16 22h3v1h-3zM21 22h1v1h-1zM23 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM9 23h1v1h-1zM11 23h1v1h-1zM13 23h1v1h-1zM15 23h1v1h-1zM18 23h6v1h-6zM0 24h7v1h-7zM8 24h2v1h-2zM12 24h2v1h-2zM15 24h1v1h-1zM22 24h3v1h-3z"/></svg></div>
+ <div><h2>官方 LINE</h2><p>掃描或點 <a href="https://lin.ee/nOg1zzd" target="_blank" rel="noopener">lin.ee/nOg1zzd</a> 加入官方帳號，接收最新保險資訊與通知。</p></div>
+</section>
+
+<style>
+.box{margin-top:16px;background:var(--card);border-radius:18px;padding:18px 20px;border:1px solid var(--line)}
+.box h2{margin:0 0 10px;font-size:17px;color:var(--blue)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.tags li{background:var(--gray);border-radius:999px;padding:5px 12px;font-size:14px;font-weight:500}
+.certs{margin:12px 0 0;padding:0;list-style:none;font-size:14px}
+.certs li{padding-left:16px;position:relative}
+.certs li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;background:var(--red)}
+dl{margin:0;display:grid;grid-template-columns:5.2em 1fr;gap:6px 10px;font-size:14.5px}
+dt{color:var(--mut)}dd{margin:0;overflow-wrap:anywhere}
+.cos p{margin:0 0 8px;font-size:14px}.cos b{color:var(--blue)}
+.btn{margin-top:14px;width:100%;min-height:48px;border:0;border-radius:12px;background:var(--blue2);color:#fff;font:700 16px "Noto Sans TC",sans-serif;cursor:pointer}
+.note{font-size:13px;color:var(--mut);text-align:center;margin-top:8px;min-height:1.4em}
+.motto2{text-align:center;margin:26px 0 0;font-size:24px;font-weight:900;color:var(--blue);letter-spacing:.12em}
+</style>
+<section class="box">
+ <h2>專業資格</h2>
+ <ul class="tags"><li>國考職能治療師</li><li>長照醫護人員</li><li>預防及延緩失能講師</li><li>ACP園藝治療師</li></ul>
+ <ul class="certs">
+  <li>人身保險業務員資格測驗合格</li><li>財產保險業務員資格測驗合格</li>
+  <li>投資型保險商品業務員資格測驗合格</li><li>外幣收付非投資型保險商品業務員資格測驗合格</li>
+ </ul>
+</section>
+<section class="box cos">
+ <h2>合作保險公司</h2>
+ <p><b>壽險公司：</b>富邦、新光、法巴、元大、臺銀、凱基、全球、遠雄、安聯、友邦、宏泰、中信台灣、保誠、第一金、安達</p>
+ <p><b>產險公司：</b>富邦、新光、國泰、臺灣、兆豐、中信、泰安、安達、明台、旺旺友聯、新安東京海上、和泰、華南、南山、第一</p>
+</section>
+<section class="box">
+ <h2>公司資訊</h2>
+ <dl>
+  <dt>公司</dt><dd>和泰保險經紀人股份有限公司</dd>
+  <dt>地址</dt><dd>330040 桃園市桃園區國聖五街8號10樓</dd>
+  <dt>電話</dt><dd>03-341-4949</dd>
+  <dt>傳真</dt><dd>03-341-4909</dd>
+  <dt>統一編號</dt><dd>86352799</dd>
+ </dl>
+ <button class="btn" id="copy" type="button">複製聯絡資訊</button>
+ <div class="note" id="msg" aria-live="polite"></div>
+</section>
+<p class="motto2 serif">珍惜信賴　不負所託</p>
+</main>
+<script>
+{
+const txt=`戴雯緣｜和泰保經團隊
+手機：0986-031-955
+個人 LINE：https://line.me/ti/p/vq-EQGUwcY
+官方 LINE：https://lin.ee/nOg1zzd
+Email：lovewendy8432@gmail.com
+公司：和泰保險經紀人股份有限公司
+地址：330040 桃園市桃園區國聖五街8號10樓
+電話：03-341-4949　傳真：03-341-4909
+網址：www.ho-tai.com.tw`;
+const msg=document.getElementById('msg');
+document.getElementById('copy').addEventListener('click',async()=>{
+ try{await navigator.clipboard.writeText(txt);msg.textContent='已複製，可貼到通訊錄或訊息中';}
+ catch(e){msg.textContent='無法自動複製，請長按上方文字複製';}
+});
+}
+</script>
+</body></html>
